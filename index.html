@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Alex Morgan — Business Analytics & Python Developer." />
+  <title>Alex Morgan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#top" class="logo">Alex<span>.</span></a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+      </label>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="btn btn-sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Business Analytics &amp; Python</p>
+          <h1>Turning messy data into clear, actionable decisions.</h1>
+          <p class="lead">
+            I&rsquo;m Alex Morgan, a B.Com Business Analytics student and developer building
+            data pipelines, dashboards, and clean web interfaces.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-label="Quick snapshot">
+          <div class="stat">
+            <span class="stat-value">15+</span>
+            <span class="stat-label">Python &amp; SQL Scripts</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">6</span>
+            <span class="stat-label">Analytics Case Studies</span>
+          </div>
+          <div class="stat">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Responsive Layouts</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          I bridge quantitative analysis and practical software. My coursework and side projects focus
+          on text processing, exploratory data analysis, automation with Python, and communicating
+          findings through readable interfaces.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Core Skills</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Data &amp; Python</h3>
+            <p>File handling, word frequency analysis, comprehensions, pandas, and reproducible scripts.</p>
+          </article>
+          <article class="card">
+            <h3>Analytics &amp; BI</h3>
+            <p>KPI modeling, cohort summaries, forecasting basics, and executive storytelling.</p>
+          </article>
+          <article class="card">
+            <h3>Web Foundations</h3>
+            <p>Semantic HTML5, modern CSS Grid &amp; Flexbox, accessible typography, and mobile-first UI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="grid-3">
+          <article class="card project-card">
+            <div class="project-meta">Python &middot; NLP</div>
+            <h3>Word Frequency Analyzer</h3>
+            <p>CLI tool that cleans raw documents, filters stop words, and exports ranked term summaries.</p>
+            <a href="#contact" class="text-link">Request walkthrough &rarr;</a>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-meta">Analytics &middot; CSV</div>
+            <h3>Retail Margin Tracker</h3>
+            <p>Automated batch processor flagging SKU discount leakage and regional margin shifts.</p>
+            <a href="#contact" class="text-link">Request walkthrough &rarr;</a>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-meta">HTML &middot; CSS</div>
+            <h3>Editorial Report System</h3>
+            <p>Print-ready web templates engineered for crisp tables, footnotes, and zero layout shift.</p>
+            <a href="#contact" class="text-link">Request walkthrough &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-alt">
+      <div class="container narrow">
+        <h2 class="section-title">Let&rsquo;s Work Together</h2>
+        <p class="section-subtitle">
+          Open to internships, analytics projects, and collaborative builds.
+        </p>
+
+        <form class="contact-form" action="#" method="post">
+          <div class="form-row">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+          </div>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" placeholder="Tell me about your project or role..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>&copy; 2026 Alex Morgan. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
